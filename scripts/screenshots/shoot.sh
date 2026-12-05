@@ -81,7 +81,8 @@ run() {
   # Article 3 (life and dignity): reading aloud, then sharing a quote from it
   setup --es last a:3; start_app
   tap "$(s $RES continue_reading)"; sleep 2
-  tap "$(s $RES read_aloud_start)"; sleep 12
+  # (the Ukrainian voice takes longer to start on the emulator)
+  tap "$(s $RES read_aloud_start)"; sleep 25
   shot 03_read_aloud
   tap "$(s $RES read_stop)"
   tap "$(s $RES share)"; sleep 2
