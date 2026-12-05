@@ -56,6 +56,10 @@ android {
     }
 
     buildTypes {
+        debug {
+            // Debug builds also run on x86_64 emulators, for the store screenshots (scripts/screenshots)
+            ndk { abiFilters += "x86_64" }
+        }
         release {
             // Smaller APK: unused code and resources are left out (the extra rules in proguard-rules.pro: the voice runtime's classes, no log lines)
             isMinifyEnabled = true
