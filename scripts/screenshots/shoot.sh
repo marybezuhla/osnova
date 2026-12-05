@@ -112,8 +112,7 @@ run() {
   tap "$(s $RES settings)"
   to_top "$(s $RES look_mode)" 300
   shot 07_themes
-  to_top "$(s $RES about_osnova)" 900
-  tap "$(s $RES about_osnova)"; sleep 2
+  up; up; tap "$(s $RES about_osnova)"; sleep 2
   shot 08_about
   back; back
 }
