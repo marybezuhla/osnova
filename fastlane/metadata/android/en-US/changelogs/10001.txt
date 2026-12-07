@@ -1,1 +1,0 @@
-Osnova 1.0.1. Requires Android 8 or newer.
