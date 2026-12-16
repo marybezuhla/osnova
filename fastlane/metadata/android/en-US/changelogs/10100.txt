@@ -1,0 +1,4 @@
+Osnova 1.1.0.
+• Stable version: the app is the same as 1.0.2.
+• New screenshots on the app page.
+Requires Android 8 or newer.
